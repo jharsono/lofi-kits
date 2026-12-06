@@ -1,0 +1,11 @@
+# Claude-generated files waiting for the producer to approve deletion
+_to_delete/
+# macOS / Ableton
+.DS_Store
+Icon?
+Backup/
+*.asd
+# safety: the app's builds and tools live in the midi-kit-preview repository
+*.html
+.venv/
+__pycache__/
